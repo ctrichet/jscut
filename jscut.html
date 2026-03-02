@@ -504,13 +504,29 @@ along with jscut.  If not, see <http://www.gnu.org/licenses/>.
                             <div class="form-horizontal">
                                 <table class="table">
                                     <tr>
-                                        <td><label for="inputSelMinNumSegments">Minimum Segments</label>
-                                        <td><input type="number" id="inputSelMinNumSegments" data-bind="value: selMinNumSegments" placeholder="Segments">
+                                        <td><label for="inputSelMinNumSegments">Minimum Segments</label></td>
+                                        <td><input type="number" id="inputSelMinNumSegments" data-bind="value: selMinNumSegments" placeholder="Segments"></td>
+                                    </tr>
                                     <tr>
-                                        <td><label for="inputSelMinSegmentLength">Minimum Segment Length (<span data-bind="text: selMinSegmentLength.units()"></span>)</label>
-                                        <td><input type="number" step="any" id="inputSelMinSegmentLength" data-bind="value: selMinSegmentLength" placeholder="Length">
+                                        <td>
+                                            <label for="inputSelMinSegmentLength">
+                                                Minimum Segment Length (<span data-bind="text: selMinSegmentLength.units()"></span>)
+                                            </label>
+                                        </td>
+                                        <td><input type="number" step="any" id="inputSelMinSegmentLength" data-bind="value: selMinSegmentLength" placeholder="Length"></td>
+                                    </tr>
                                 </table>
                             </div>
+
+                            <!-- Bouton Select All -->
+                            <div class="form-group">
+                                <div class="col-sm-12">
+                                    <button type="button" class="btn btn-default" data-bind="click: selectAll">
+                                        Select All
+                                    </button>
+                                </div>
+                            </div>
+
                         </div>
                     </div>
                 </div>

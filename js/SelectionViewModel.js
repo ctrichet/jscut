@@ -51,6 +51,21 @@ function SelectionViewModel(svgViewModel, materialViewModel, selectionGroup) {
         return selectionGroup.selectAll("path");
     }
 
+    self.selectAll = function () {
+        self.clearSelection();
+
+        console.log("Select All triggered");
+
+        var paths = contentGroup.selectAll("path");
+
+        paths.forEach(function (elem) {
+            var snapElem = Snap(elem);
+            self.clickOnSvg(snapElem);
+        });
+
+        console.log("Final number of selected paths:", self.selNumSelected());
+    };
+    
     self.clearSelection = function () {
         selectionGroup.selectAll("path").remove();
         self.selNumSelected(0);
@@ -75,3 +90,5 @@ function SelectionViewModel(svgViewModel, materialViewModel, selectionGroup) {
         }
     }
 }
+
+
